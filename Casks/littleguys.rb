@@ -1,6 +1,6 @@
 cask "littleguys" do
-  version "0.4.1"
-  sha256 "4f884f1169cb6b57ab66114e3aa8b4218015fcf56ce1f22a778fea6e80926671"
+  version "0.4.2"
+  sha256 "1473d7a75443e9beb7e39eff9acba53c87290c079960bbb6475106bba10b54d4"
 
   url "https://github.com/herval/littleguys/releases/download/v#{version}/littleguys_#{version}_universal.dmg"
   name "littleguys"
